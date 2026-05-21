@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To The Greatest Friend Alive!</title>
+    <style>
+        /* General Setup */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a0b2e, #4c1c5c, #963d74);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Fairy Dust Background Animation */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1px),
+                radial-gradient(circle, rgba(255,200,251,0.6) 2px, transparent 2px),
+                radial-gradient(circle, rgba(180,230,255,0.4) 1.5px, transparent 1.5px);
+            background-size: 550px 550px, 400px 400px, 350px 350px;
+            background-position: 0 0, 40px 60px, 130px 270px;
+            animation: fairyDust 20s linear infinite;
+            z-index: 1;
+            opacity: 0.7;
+        }
+
+        @keyframes fairyDust {
+            0% { background-position: 0 0, 40px 60px, 130px 270px; }
+            100% { background-position: 550px 1100px, 400px 800px, 350px 700px; }
+        }
+
+        /* Main Container Card */
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 3rem 2rem;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 90%;
+            z-index: 10;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            color: #ffd700;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+            font-family: 'Georgia', serif;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            color: #f0e6f2;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #ff9ebb;
+            text-shadow: 0 0 8px rgba(255, 158, 187, 0.4);
+        }
+
+        /* Magical Button */
+        .magic-btn {
+            background: linear-gradient(45deg, #ff6b6b, #ff8e53, #ff4081);
+            background-size: 200% auto;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 64, 129, 0.4);
+            transition: all 0.3s ease;
+            outline: none;
+            margin-top: 1rem;
+        }
+
+        .magic-btn:hover {
+            transform: scale(1.05) translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 64, 129, 0.6);
+            background-position: right center;
+        }
+
+        .magic-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Butterfly Elements */
+        .butterfly {
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="%23ff79c6"><path d="M464 96c-18 0-34.3 8.3-45.3 21.3C397.4 90.4 353.1 64 304 64c-53.1 0-99.7 31-122.1 76.2C159.5 95 112.9 64 60 64c-22.1 0-42.6 5.8-60 16v288c17.4-10.2 37.9-16 60-16 52.9 0 99.5 31 121.9 76.2C204.3 481 250.9 512 304 512c49.1 0 93.4-26.4 114.7-53.3c11 13 27.3 21.3 45.3 21.3 32 0 58-26 58-58V154c0-32-26-58-58-58z"/></svg>');
+            background-size: contain;
+            background-repeat: no-repeat;
+            pointer-events: none;
+            z-index: 5;
+            animation: fly 4s linear forwards;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fly {
+            0% {
+                transform: translate(0, 0) scale(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+                transform: translate(var(--x1), var(--y1)) scale(1) rotate(15deg);
+            }
+            50% {
+                transform: translate(var(--x2), var(--y2)) scale(1.2) rotate(-15deg);
+            }
+            100% {
+                transform: translate(var(--x3), var(--y3)) scale(0.5) rotate(30deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hey Shalini! ✨</h1>
+        <p>This is a little reminder that you are, without a doubt, the <span class="highlight">greatest friend alive</span>. 💛</p>
+        <p>I miss you tons! I especially miss our legendary <span class="highlight">drinking sessions</span>, the endless laughs, and all the chaotic late-night conversations. Nobody can match your vibe.</p>
+        <p>Hang tight, because I am going to <span class="highlight">see you super soon</span> and we are definitely making up for lost time! 🥂</p>
+        
+        <button class="magic-btn" onclick="releaseButterflies(event)">Send Love & Butterflies 🦋</button>
+    </div>
+
+    <script>
+        function releaseButterflies(event) {
+            const btn = event.target;
+            const rect = btn.getBoundingClientRect();
+            
+            // Generate 15 butterflies per click
+            for (let i = 0; i < 15; i++) {
+                const butterfly = document.createElement('div');
+                butterfly.classList.add('butterfly');
+                
+                // Start position centered on the button
+                const startX = rect.left + rect.width / 2 + window.scrollX;
+                const startY = rect.top + rect.height / 2 + window.scrollY;
+                
+                butterfly.style.left = startX + 'px';
+                butterfly.style.top = startY + 'px';
+
+                // Randomize flight paths using CSS variables
+                const dirX = Math.random() > 0.5 ? 1 : -1;
+                const dirY = -1; // Always fly upwards
+
+                butterfly.style.setProperty('--x1', `${(Math.random() * 80 + 20) * dirX}px`);
+                butterfly.style.setProperty('--y1', `${(Math.random() * 100 + 50) * dirY}px`);
+                
+                butterfly.style.setProperty('--x2', `${(Math.random() * 150 + 100) * dirX}px`);
+                butterfly.style.setProperty('--y2', `${(Math.random() * 250 + 150) * dirY}px`);
+                
+                butterfly.style.setProperty('--x3', `${(Math.random() * 250 + 200) * dirX}px`);
+                butterfly.style.setProperty('--y3', `${(Math.random() * 450 + 350) * dirY}px`);
+
+                // Give each butterfly a slightly different color shade and size
+                const colors = ['#ff79c6', '#ffb86c', '#ff5555', '#8be9fd', '#f1fa8c'];
+                const randomColor = colors[Math.floor(Math.random() * colors.length)];
+                butterfly.style.filter = `drop-shadow(0 0 5px ${randomColor}) hue-rotate(${Math.random() * 360}deg)`;
+                
+                // Randomize animation duration and delay
+                butterfly.style.animationDuration = (Math.random() * 2 + 2) + 's';
+
+                document.body.appendChild(butterfly);
+
+                // Clean up butterfly elements after they fly away
+                setTimeout(() => {
+                    butterfly.remove();
+                }, 4000);
+            }
+        }
+    </script>
+</body>
+</html>
